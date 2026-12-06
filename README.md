@@ -1,6 +1,6 @@
 # OrderLab - Python CI/CD
 
-대학교 오픈소스SW개발 실습, Python_CICD.pdf 기준. 현재 Level 3까지 구현.
+대학교 오픈소스SW개발 실습, Python_CICD.pdf 기준. 현재 Level 4까지 구현.
 Python 3.14, Ruff lint/format, pytest, CSV 매출 집계, FastAPI app factory, GitHub Actions/Pages.
 
 ## 실행 (프로젝트 루트)
