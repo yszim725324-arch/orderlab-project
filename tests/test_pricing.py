@@ -44,3 +44,7 @@ def test_invalid_discount(discount):
 def test_negative_price_or_quantity(price, qty):
     with pytest.raises(ValueError, match="negative input"):
         final_total(price, qty, 0)
+
+
+def test_discounted_amount_at_free_shipping_boundary():
+    assert final_total(62_500, 1, 20) == 50_000
